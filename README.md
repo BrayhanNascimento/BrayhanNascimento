@@ -4,13 +4,17 @@
 
 Tenho 16 anos e estou construindo minha carreira como desenvolvedor. Atualmente estudo HTML, CSS, Git e GitHub, e publico meus projetos para acompanhar minha evolução.
 
-## Tecnologias que estou aprendendo
-- HTML
-- CSS
-- JavaScript
-- Git
-- GitHub
+## 🚀 Tecnologias
 
+📚 HTML
+
+🎨 CSS
+
+⚡ JavaScript (aprendendo)
+
+🔧 Git
+
+🌐 GitHub
 ## Objetivos para 2027
 - Criar projetos completos para meu portfólio
 - Aprender JavaScript avançado
