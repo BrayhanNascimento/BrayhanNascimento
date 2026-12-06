@@ -1,16 +1,20 @@
-## Hi there 👋
+# Olá, eu sou Brayhan 👋
 
-<!--
-**BrayhanNascimento/BrayhanNascimento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Programação
 
-Here are some ideas to get you started:
+Tenho 16 anos e estou construindo minha carreira como desenvolvedor. Atualmente estudo HTML, CSS, Git e GitHub, e publico meus projetos para acompanhar minha evolução.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias que estou aprendendo
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+
+## Objetivos para 2027
+- Criar projetos completos para meu portfólio
+- Aprender JavaScript avançado
+- Aprender desenvolvimento web
+- Conseguir minha primeira oportunidade na área de tecnologia
+
+📍 São Paulo, SP
